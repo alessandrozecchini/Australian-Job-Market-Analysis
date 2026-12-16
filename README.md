@@ -126,7 +126,9 @@ Although it is not possible to determine whether these records originated from t
 
 After removing these extreme values, the highest salary offer in the dataset was **1.5 million AUD**, associated with a position in the **Banking & Financial Services** category located in **Sydney**.
 
-Additionally, salary values below **10,000 AUD** were excluded because some records appeared to represent hourly, daily, or weekly compensation rather than annual salaries (for example, values such as `24` or `825`).
+Additionally, 45 salary values below **10,000 AUD** were excluded because some records appeared to represent hourly, daily, or weekly compensation rather than annual salaries (for example, values such as `24` or `825`).
+
+Following these exclusions, the final sample available for salary analysis consisted of 1,671 records out of the 1,719 initially analyzable salary entries.
 
 ---
 
